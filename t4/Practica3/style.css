@@ -1,0 +1,154 @@
+/* styles.css */
+
+/* ===== Variables y base ===== */
+:root {
+    --bg: #0b0d12;
+    --surface: #141824;
+    --surface-2: #10131c;
+    --text: #e6e8ee;
+    --muted: #9aa3b2;
+    --primary: #6aa2ff;
+    --accent: #ff6ad5;
+    --ok: #31c48d;
+    --warn: #f4b740;
+    --danger: #ef4444;
+    --chip-border: rgba(230, 232, 238, 0.2);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+/* aquí vuestros css */
+
+body {
+    background-color: var(--bg);
+    font-family: BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    line-height: normal;
+}
+
+header {
+    justify-content: space-between;
+    display: flex;
+    flex-wrap: wrap;
+    height: 10%;
+    background-color: var(--surface-2);
+    margin: -3px;
+    padding: 3px;
+    align-items: center;
+}
+
+nav a {
+    color: var(--text);
+    text-decoration: none;
+    justify-content: space-around;
+    margin: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+header h1 {
+    font-size: 1.5em;
+}
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    height: 40%;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+}
+
+.grid {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    height: 40%;
+    justify-content: space-between;
+
+}
+
+.card {
+    border: 1px solid var(--chip-border);
+    border-radius: 1.5ch;
+    width: 210px;
+    height: 100%;
+    background-color: var(--surface-2);
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 15px;
+}
+
+.thumb {
+    border-top-right-radius: 1.5ch;
+    border-top-left-radius: 1.5ch;
+    height: 100px;
+    background-color: var(--surface);
+}
+
+.card:hover {
+    box-shadow: black;
+    transform: scale(1.05);
+    transition: 5ms;
+    border: 1px solid var(--primary);
+}
+
+.card h3 {
+    margin-top: 5px;
+    padding: 10px;
+}
+
+ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    justify-content: start;
+    margin-left: -40px;
+}
+
+.chip {
+    padding: 5px;
+    border: 1px solid var(--chip-border);
+    border-radius: 10ch;
+    margin: 3px
+}
+
+.btn {
+
+    background: linear-gradient(to right, var(--primary), var(--accent));
+    color: black;
+    padding: 5px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-decoration: none;
+    margin: auto 10px 0;
+    width: 5em;
+    height: 2em;
+    text-align: center;
+}
+
+footer {
+    height: 10%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    padding-top: 5px;
+}
+
+[data-level^="principiante"] {
+    border-color: var(--danger);
+}
+
+[data-level^="medio"] {
+    border-color: var(--warn);
+}
+
+[data-level^="avanzado"] {
+    border-color: var(--ok);
+}

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>Notificar incidencia</title>
+    </head>
+    <body>
+        <form action="procesar-incidencia.php" method="post">
+            <fieldset>
+                <legend>Datos de la incidencia</legend>
+                <label for="usuario">Usuario:</label>
+                <br>
+                <input type="text" name="usuario" id="usuario">
+                <br><br>
+                <label for="departamento">Departamento:</label>
+                <br>
+                <select name="departamento" id="departamento" >
+                    <option value="informatica">Informática</option>
+                    <option value="marketing">Marketing</option>
+                    <option value="ventas">Ventas</option>
+                </select>
+                <br><br>
+                <label for="descripcion">Descripción:</label>
+                <br>
+                <textarea name="descripcion" id="descripcion" cols="40" rows="3" placeholder="Describa la incidencia..."></textarea>
+                <br><br>
+                <label for="contraseña">Contraseña:</label>
+                <br>
+                <input type="password" name="contraseña" id="contraseña">
+            </fieldset>
+            <fieldset>
+                <legend>Botones de reset y envío</legend>
+                <input type="reset" value="Resetear">
+                <input type="submit" value="Enviar">
+
+            </fieldset>
+        </form>
+    </body>
+</html>

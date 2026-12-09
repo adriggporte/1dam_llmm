@@ -1,0 +1,28 @@
+body {
+    width: 60em;
+    padding: 0.75em 20%;
+}
+
+h1 {
+    text-align: center;
+}
+
+.container1 {
+    float: left;
+    width: 16em;
+}
+.container2 {
+    float: right;
+    width: 44em;
+}
+.lista2 {
+    width: 100%;
+    margin-left: -2.5em;
+}
+
+.lista2 li {
+    float: left;
+    width: 31%;
+    list-style: none;
+    margin-right: 0.5em;
+}

@@ -1,0 +1,39 @@
+h1 {
+    font-size: 40px;
+    color:darkslategray;
+}
+h2 {
+    font-size: 20px;
+    color: peru;
+}
+p {
+    line-height: normal;
+    color: #345d77;
+}
+a {
+    text-decoration: none;
+    color: rgb(4, 177, 159);
+}
+li {
+    font-size: 15px;
+    list-style: lower-roman;
+}
+.destacado{
+    background-color: rgba(225, 255, 221, 0.877);
+}
+.nota{
+    font-style: italic;
+    opacity: inherit;
+}
+.caps{
+    text-transform: uppercase;
+}
+#cabecera{
+    letter-spacing: 5px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: rgb(255, 253, 222);
+}
+#pie{
+    font-size: 10px;
+    color: rgb(100, 99, 167);
+}

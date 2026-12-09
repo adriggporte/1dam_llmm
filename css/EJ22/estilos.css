@@ -1,0 +1,15 @@
+div{
+    width: 100px;
+    background-color: blue;
+    text-align: center;
+    margin: 3px ;
+}
+a{
+    text-decoration: none;
+    background-color: blue;
+    text-align: center;
+    color: white;
+}
+div:hover{
+    border: 2px red solid;
+}

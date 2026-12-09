@@ -1,0 +1,80 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #0D3B66;
+    color: #FAF0CA;
+}
+
+h1::before {
+    content: "❁";
+    color: #EE964B;
+}
+
+h1::after {
+    content: "❁";
+    color: #EE964B;
+}
+
+.restaurante {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-between;
+
+}
+
+#datos {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 50%;
+    padding: 1.5em;
+}
+
+.tabla {
+    border-color: #ff7d00;
+    border-style:ridge;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    padding: 2em;
+}
+
+#tabla {
+    margin-right: 2em;
+}
+
+#ingredientes {
+    margin-left: 2em;
+    margin-top: 5em;
+}
+
+#tabla h2 {
+    text-align: center;
+}
+
+.precio {
+    text-align: center;
+}
+
+.precio h2 {
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+.precio p {
+    font-size: 1.5em;
+    margin-top: -0.5em;
+}
+
+.precio span  {
+    color: #ffbe0b;
+}
+
+#datos span:hover {
+    color: #ffbe0b;
+}

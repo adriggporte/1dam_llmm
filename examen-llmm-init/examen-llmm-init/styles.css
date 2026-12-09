@@ -1,0 +1,370 @@
+/* ============ Base, variables y resets ============ */
+:root {
+    --bg: #0f1116;
+    --surface: #171b24;
+    --surface-2: #121620;
+    --text: #e9edf3;
+    --muted: #9aa3b2;
+    --primary: #ffd34e;
+    --accent: #7aa2ff;
+    --border: rgba(255, 255, 255, .12);
+    --shadow: 0 6px 20px rgba(0, 0, 0, .30);
+    --shadow-lg: 0 12px 32px rgba(0, 0, 0, .40);
+
+    /* sistema de espaciado */
+    --s-1: .25rem;
+    --s-2: .5rem;
+    --s-3: .75rem;
+    --s-4: 1rem;
+    --s-5: 1.25rem;
+    --s-6: 1.5rem;
+}
+
+html {
+    font-size: 16px;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.6;
+    font-size: 1rem;
+    background-color: var(--bg);
+    color: var(--text);
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.site-header {
+    background-color: var(--surface);
+    padding: 1rem;
+    border-bottom: 2px solid var(--border);
+}
+
+.site-header h1 {
+    margin: 0;
+}
+
+.main-nav {
+    margin-top: 1rem;
+}
+
+.nav-item {  
+    color: var(--text);
+    text-decoration: none;
+    margin-right: 12px;
+    display: inline;
+}
+
+.nav-item:hover {
+    text-decoration: underline;
+}
+
+.nav-item:focus {
+    outline: 2px solid var(--text);
+    outline-offset: 2px;
+}
+
+.hero {
+    width: 70%;
+}
+
+.intro-aside {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    gap: 1rem;
+    display: flex;
+    align-items: flex-start;
+    padding: 1rem;
+}
+
+.intro-aside p {
+    order: 2;
+}
+
+.img-left {
+    order: 1;
+    height: 200px;
+    border: 2px solid var(--accent);
+    border-radius: 5px;
+}
+
+.img-right {
+    order: 3;
+    height: 200px;
+    border: 2px solid var(--primary);
+    border-radius: 5px;
+}
+
+#capitulos {
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%;
+    margin: 1rem;
+    justify-content:space-between;
+}
+
+#personajes {
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%;
+    margin: 1rem;
+    justify-content:space-between;
+}
+
+#lugares {
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%;
+    margin: 1rem;
+    justify-content:space-between;
+}
+
+.t-cap {
+    width: 10%;
+}
+
+.grid {
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: end;
+    gap: 1rem;
+    
+}
+
+.card {
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    width: 30%;
+    overflow: hidden;
+    height: 350px;
+}
+
+.card:hover{
+    transition: 0.3s;
+    transform: scale(1.05);
+    border-color: var(--text);
+    box-shadow: var(--shadow-lg);
+}
+
+.thumb {
+    width: 100%;
+    background-color: var(--surface-2);
+    height: 50%;
+    aspect-ratio:16/9;
+}
+
+.card h3{
+    padding-left: 1rem;
+}
+
+.desc {
+    color: var(--muted);
+    padding-left: 1rem;
+    margin-top: -1rem;
+}
+
+.chip {
+    border:2px solid var(--muted);
+    background-color: var(--surface-2);
+    border-radius: 20px;
+    display: block;
+    margin-left: 1rem;
+    margin-right: 1rem;
+    padding: 0.2rem;
+    margin-top: -0.5rem;
+}
+
+.chip:hover{
+    transition: 0.2s;
+    background-color: #9aa3b262;
+}
+
+.chip[data-type="capitulo"] {
+    border-color: var(--primary);
+}
+
+.chip[data-type="personaje"] {
+    border-color: var(--accent);
+}
+
+.chip[data-type="lugar"] {
+    border-color: rgb(245, 0, 180);
+}
+
+.btn {
+    background: linear-gradient(to right, var(--primary ), var(--accent));
+    color: black;
+    font-weight: bold;
+    display: block;
+    width: 60%;
+    margin-left: 1rem;
+    margin-top: 0.4rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+.chip:hover{
+    transform: translateY(-5px);
+    transition: 0.2s;
+}
+
+.btn:focus{
+    outline: 2px solid var(--text);
+    outline-offset: 2px;
+}
+
+footer {
+    background-color: var(--surface);
+    border-top: 2px solid var(--border);
+    color: var(--muted);
+    text-align: center;
+    padding: 0.5rem;
+}
+
+#tabla {
+    width: 70%;
+}
+
+table {
+    width: 100%;
+}
+
+thead {
+    background-color: #ffd34e57;
+    font-weight: bold;
+}
+
+thead td {
+    border-bottom: 2px solid var(--primary);
+}
+
+td {
+    border-bottom: 2px solid var(--border);
+    padding: 0.5rem;
+}
+
+tr:nth-child(even) {
+    background-color: #9aa3b21b;
+}
+
+.multimedia {
+    width: 70%;
+}
+
+
+
+.media-frame {
+    width: 100%;
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    background-color: var(--surface);
+    padding: 0.5rem;
+}
+
+#contacto {
+    width: 70%;
+}
+
+.t-contacto {
+    width: 100%;
+}
+
+form {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    width: 49%;
+}
+
+fieldset {
+    border: 2px solid var(--border);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+legend {
+    border: 2px solid var(--border);
+    border-radius: 20px;
+}
+
+label {
+    font-weight: bold;
+}
+
+#nombre {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 5px;
+    padding: 0.5rem;
+    color: var(--text);
+}
+
+#nombre:focus {
+    outline: 2px solid var(--text);
+    outline-offset: 2px;
+}
+
+#email {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 5px;
+    padding: 0.5rem;
+    color: var(--text);
+}
+
+#email:focus {
+    outline: 2px solid var(--text);
+    outline-offset: 2px;
+}
+
+#privacidad {
+    margin-top: 1rem;
+}
+
+#privacidad:focus {
+    outline: 2px solid var(--text);
+    outline-offset: 2px;
+}
+
+select {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 5px;
+    padding: 0.5rem;
+    color: var(--text);
+}
+
+textarea {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    border-radius: 5px;
+    padding: 0.5rem;
+    height: 100px;
+    color: var(--text);
+}
+
+.map-frame {
+    width: 49%;
+    border-radius: 5px;
+    height: 400px;
+}
+
+.form-grid{
+    display: flex;
+    justify-content: space-between;
+}

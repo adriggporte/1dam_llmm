@@ -1,0 +1,153 @@
+/* styles.css */
+
+/* ===== Tipografía base con REM ===== */
+html {}
+
+/* referencia para rem */
+body {
+    font-family: Inter, Roboto, Helvetica, serif;
+    background-color: black;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+/* Header: usa rem para tamaños */
+.site-header {
+    font-size: 1rem;
+    color: white;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    padding: 1rem;
+}
+
+.logo {
+    letter-spacing: 2px;
+}
+
+/* rem */
+
+/* NAV items en línea (display inline) */
+.nav-item {
+    color: white;
+    text-decoration: none;
+    padding-right: 2rem;
+    font-size: 1.25rem;
+    display: inline;
+}
+
+.nav-item:hover {
+    color: #E4002B;
+    text-decoration: underline;
+}
+
+/* Banner: imagen 100% de ancho (porcentaje) */
+.banner {
+    background-color: white;
+    max-height: 420px;
+    padding-bottom: 1.25em;
+    height: 30em;
+}
+.banner img {
+    width: 100%;
+    height: 100%;
+}
+
+/* Contenido general con rem en tipografía */
+.contenido {
+    background-color: white;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+/* rem */
+
+/* ===== SINOPSIS ===== */
+/* Floats a izquierda/derecha con % y px */
+.img-left {
+    float: left;
+    width: 30%;
+    border: 2px solid #E4002B;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-right: 1em;
+    margin-top: 0.75em;
+}
+
+.img-right {
+    float: right;
+    width: 30%;
+    border: 2px solid #3A5FE5;
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-top: 0.75em;
+}
+
+/* Texto de sinopsis con rem */
+.sinopsis h2 {}
+
+/* rem */
+.sinopsis p {
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/* rem */
+
+/* Enlace tipo botón mostrado como bloque */
+.cta-block {
+    display: block;
+    background-color: black;
+    width: 15%;
+    padding: 15px;
+    margin: 20px 20px 20px 10px;
+    
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+}
+
+.cta-block:hover {
+    background-color: #E4002B;
+    border: 2px solid black;
+    transition-duration: 0.2s;
+    text-decoration: underline;
+}
+
+/* Clearfix para cerrar floats dentro de .sinopsis */
+.clearfix::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+/* ===== GALERÍA ===== */
+/* Imágenes pequeñas en línea */
+.galeria {
+    padding: 15px;
+}
+
+/* rem */
+.gal-item {
+    margin-right: 8px;
+    border: 2px solid black;
+    border-radius: 3px;
+}
+
+.gal-item:last-child {}
+
+.gal-item:hover {
+    opacity: 0.7;
+    transition-duration: 0.2s;
+}
+
+/* ===== FOOTER ===== */
+.site-footer {
+    color: white;
+    display: flex;
+    justify-content: center;
+    padding: 1rem;
+    font-size: 0.9rem;
+}

@@ -1,0 +1,67 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.nosifer-regular {
+    font-family: "Nosifer", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.mountains-of-christmas-regular {
+    font-family: "Mountains of Christmas", serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.mountains-of-christmas-bold {
+    font-family: "Mountains of Christmas", serif;
+    font-weight: 700;
+    font-style: normal;
+}
+
+h1 {
+    text-align: center;
+}
+
+p {
+    text-align: justify;
+    font-size: 12px;
+}
+
+.subtitle {
+    font-style: italic;
+    font-size: 10px;
+    text-align: center;
+}
+
+.subtitle2 {
+    font-size: 10px;
+    text-align: center;
+}
+
+a {
+    color: black;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: darkred;
+}
+
+.subfooter {
+    font-weight: bold;
+}
+
+.container {
+    border-top: 1px solid black;
+    border-bottom: 1px solid black;
+}
+
+#p1 {
+    color: red;
+}
+
+#p3 {
+    color: #3b007d;
+}

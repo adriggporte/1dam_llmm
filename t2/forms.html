@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <title>Prueba Formulario</title>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+        <h1>Forms</h1>
+        <form method="post" action="#" enctype="multipart/form-data">
+            <fieldset>
+                <legend>Datos personales</legend>
+                <label for="nombre">Nombre</label>
+                <input type="text" name="nombre" placeholder="Escribe tu nombre">
+                <br><br>
+                <label for="apellidos">Apellidos</label>
+                <input type="text" name="apellidos" placeholder="Escribe tus apellidos">
+            </fieldset>
+            <br><br>
+            <label for="resgistrar">Acepar registro</label>
+            <input type="checkbox" name="registrar" checked>
+            <br><br>
+            <h3>Selecciona tu color favorito</h3>
+            <label for="colores">Rojo</label>
+            <input type="radio" name="color" value="rojo">
+            <label for="colores">Verde</label>
+            <input type="radio" name="color" value="verde">
+            <label for="colores">Azul</label>
+            <input type="radio" name="color" value="azul">
+            <br><br>
+            <label for="dni_anv">DNI Anverso</label>
+            <input type="file" name="dni_anv" placeholder="Subir fichero">
+            <br><br>
+            <label for="dni_rev">DNI Reverso</label>
+            <input type="file" name="dni_rev" placeholder="Subir fichero">
+            <br><br>
+            <label for="edad">Edad</label>
+            <input type="text" name="edad" value="40" readonly>
+            <br><br>
+            <label for="nombre">Edad</label>
+            <input type="text" name="edad" value="40" disabled>
+            <br><br>
+            <input type="button" value="Enviar">
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Reset">
+            <br><br>
+            <label for="password">Contraseña</label>
+            <input type="date" name="password">
+            <br><br>
+            <label for="numero">Número</label>
+            <input type="number" name="numero" min="0" max="10">
+            <br><br>
+            <label for="equipo">Equipo</label>
+            <select name="equipo">
+                <option name="0">Valencia</option>
+                <option name="1">Barça</option>
+                <option name="2" selected>Madrid</option>
+            </select>
+            <br><br>
+            <label for="equipos">Equipos</label>
+            <select multiple name="equipos[]">
+                <option name="0">Valencia</option>
+                <option name="1">Barça</option>
+                <option name="2">Madrid</option>
+            </select>
+            <br><br>
+            <label for="ingredientes">Ingredientes</label>
+            <select name="ingredientes">
+                <option name="0">Selecciona los ingredientes...</option>
+                <optgroup label="Pescaderia">
+                    <option name="0">Trucha</option>
+                    <option name="1">Salmón</option>
+                    <option name="2">Dorada</option>
+                </optgroup>
+                <optgroup label="Horno">
+                    <option name="3">Pan</option>
+                    <option name="4">Brioche</option>
+                    <option name="5">Donuts</option>
+                </optgroup>
+            </select>
+            <br><br><br>
+            <label for="comentario">Comentario</label>
+            <br>
+            <textarea cols="30" rows="10" name="comentarios"></textarea>
+            <br><br>
+
+        </form>
+    </body>
+</html>

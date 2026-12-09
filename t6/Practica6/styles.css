@@ -1,0 +1,208 @@
+/* styles.css */
+
+/* ===== Variables y base (rem) ===== */
+:root {
+    --bg: #0f1116;
+    --surface: #171b24;
+    --text: #e9edf3;
+    --muted: #9aa3b2;
+    --primary: #7aa2ff;
+    --accent: #ff8bd1;
+    --border: rgba(255, 255, 255, 0.12);
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--bg);
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: var(--text);
+}
+
+header {
+    background-color: var(--surface);
+    border-bottom: 1px solid var(--border);
+}
+
+header h1 {
+    margin-top: 0px;
+    padding: 1rem;
+    padding-bottom: 0;
+}
+
+nav {
+    padding-bottom: 1rem;
+    padding-left: 1rem;
+}
+
+.nav-item{
+    display: inline;
+    color: var(--text);
+    text-decoration: none;
+    margin-right: 1rem;
+}
+
+.nav-item:focus {
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+}
+
+.nav-item:hover {
+    text-decoration: underline;
+}
+
+.nav-item:after {
+    color: var(--primary);
+}
+
+main {
+    padding: 1rem;
+}
+
+article p{
+    padding-bottom: 0.5rem;
+}
+
+.tag {
+    border: 1px solid var(--border);
+    padding: 0.5rem;
+    border-radius: 25px;
+    background-color: var(--surface);
+}
+
+.btn {
+    color: var(--surface);
+    background-color: var(--primary);
+    border-radius: 5px;
+    padding: 1rem;
+    margin-top: 1rem;
+    display: block;
+    width: 11rem;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: var(--accent);
+}
+
+.media-frame {
+    background-color: var(--surface);
+    border: 2px solid var(--border);
+    margin-bottom: 1rem;
+    padding: 0.5rem;
+    border-radius: 8px;
+}
+
+.media-frame video {
+    width: 100%;
+    height: 50rem;
+}
+
+.media-frame audio {
+    width: 100%;
+}
+
+#datos-rapidos {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    padding: 1rem;
+    padding-top: 0.2rem;
+}
+
+#datos-rapidos ul {
+    padding-left: 4rem;
+}
+
+#datos-rapidos li {
+    padding-bottom: 0.5rem;
+}
+
+#datos-rapidos h3 {
+    margin-top: -0.5rem;
+}
+
+.nav-item-mini {
+    display: inline;
+    color: var(--text);
+    text-decoration: none;
+    margin-right: 0.5rem;
+}
+
+.nav-item-mini:focus {
+    border: 1px solid var(--accent);
+    border-radius: 3px;
+}
+
+.nav-item-mini:hover {
+    text-decoration: underline;
+}
+
+.nav-item-mini:after {
+    color: var(--primary);
+}
+
+
+
+footer {
+    border-top: 1px solid var(--border);
+    background-color: var(--surface);
+}
+
+footer p{
+    margin: 0;
+    padding: 1rem;
+    text-align: center;
+}
+
+#hitos li {
+    padding-bottom: 1rem;
+}
+
+input {
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text);
+    margin-top: 1rem;
+    padding: 0.5rem;
+}
+
+input::placeholder {
+    color: var(--muted);
+}
+
+.form {
+    background-color: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+}
+
+textarea {
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 5px;
+    color: var(--text);
+    margin-top: 1rem;
+    padding: 0.5rem;
+    width: 15rem;
+    height: 3rem;
+}
+
+textarea::placeholder {
+    color: var(--muted);
+}
+
+.btn-form {
+    border: 1px solid var(--border);
+    padding: 0.5rem;
+    border-radius: 25px;
+    background-color: var(--primary);
+    margin-right: 1rem;
+}
+
+.btn-form:hover {
+    background-color: var(--accent);
+}
