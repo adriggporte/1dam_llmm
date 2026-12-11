@@ -86,10 +86,23 @@ function renderTasks() {
 
         taskList.appendChild(li);
     })
+
+    // Llamamos a la función que actualiza el contador de tareas
+    updateCounter();
 }
 
 // ----- 3. Contador de tareas -----
+function updateCounter() {
+    // Guarda en variable de total, la longitud de tasks, es decir, la cantidad de elementos
+    const  total = tasks.length;
 
+    // Operacion ternaria (como un if), si total es igual a 1, mostrar 1 tarea,
+    // else (que es el :), mostrar la variable total ( formateada con ${} )
+    const texto = total === 1 ? "1 tarea" : `${total} tareas`
+
+    // Actualiza el contenido del contador de tareas con la variable texto
+    taskCounter.textContent = texto;
+}
 
 // ----- 4. Manejar clicks en la lista (event delegation) -----
 
