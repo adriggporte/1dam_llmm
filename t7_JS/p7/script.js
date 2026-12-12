@@ -6,7 +6,7 @@
 const form = document.getElementById('todo-form');
 const input = document.getElementById('todo-input');
 const taskList = document.getElementById('task-list');
-const taskCounter = document.getElementById('task-counter');
+const taskCounter =  document.getElementById('task-counter');
 const clearTasksBtn = document.getElementById('clear-tasks-btn');
 
 // Array donde guardaremos las tareas en memoria
