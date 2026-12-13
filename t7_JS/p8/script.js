@@ -9,6 +9,7 @@ const thumbs = document.querySelectorAll(".thumb");
 const btnLeft = document.getElementById('btn-left');
 const btnRight = document.getElementById('btn-right');
 let indice = 0;
+const contador = document.getElementById('task-counter')
 
 // Recorremos todas las miniaturas y les añadimos un listener
 thumbs.forEach((thumb, index) => {
@@ -35,6 +36,8 @@ thumbs.forEach((thumb, index) => {
 
         // Aplicar el fade zoom
         aplicarFadeZoom(mainImage)
+
+        actualizarContador()
     })
 });
 
@@ -49,6 +52,7 @@ btnLeft.addEventListener('click', (event) => {
     }
     actualizarIndice()
     aplicarFadeZoom(mainImage)
+    actualizarContador()
 })
 
 btnRight.addEventListener('click', (event) => {
@@ -59,6 +63,7 @@ btnRight.addEventListener('click', (event) => {
     }
     actualizarIndice()
     aplicarFadeZoom(mainImage)
+    actualizarContador()
 })
 
 // Esta función es lo mismo que en las miniaturas seleccionables pero cambiando el target del evento por el indice de la lista de thumbs
@@ -104,4 +109,10 @@ function aplicarFadeZoom(img) {
             fill: 'forwards'
         }
     )
+}
+
+// Feature de contador
+function actualizarContador() {
+    let index = indice+1
+    contador.textContent = "Imagen "+index+" de "+thumbs.length
 }
