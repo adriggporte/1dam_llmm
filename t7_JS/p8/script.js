@@ -44,7 +44,7 @@ thumbs.forEach((thumb, index) => {
 // Feature botones
 // Para cada botón le metemos una escucha y con un índice utilizando la lista thumbs que nos devuelve la línea 8 podemos recorrerlos
 // Solo falta actualizar la imagen principal con el valor del indice cambiado para que indique a esa
-btnLeft.addEventListener('click', (event) => {
+btnLeft.addEventListener('click', () => {
     if (indice === 0) {
         indice = thumbs.length-1;
     } else {
@@ -55,7 +55,7 @@ btnLeft.addEventListener('click', (event) => {
     actualizarContador()
 })
 
-btnRight.addEventListener('click', (event) => {
+btnRight.addEventListener('click', () => {
     if (indice === thumbs.length-1) {
         indice = 0;
     } else {
