@@ -11,6 +11,7 @@ const resultEl = document.getElementById("result");
 const numberButtons = document.querySelectorAll("[data-number]");
 const operatorButtons = document.querySelectorAll("[data-operator]");
 const actionButtons = document.querySelectorAll("[data-action]");
+let decimalActiv = false;
 
 // ==========================
 //   UTILIDADES
@@ -39,48 +40,92 @@ function getCurrentNumberChunk() {
 //   ACCIONES
 // ==========================
 function clearAll() {
+    decimalActiv = false;
     expression = "";
     result = "0";
     updateDisplay();
 }
 
 function backspace() {
-
+    if (expression[expression.length-1] === ".") {
+        decimalActiv = false;
+    }
+    expression = expression.slice(0, expression.length-1)
+    updateDisplay()
 }
 
 function appendNumber(n) {
     // Evitar que empiece con múltiples ceros tipo "0002"
-
+    if (expression[0] === "0" && expression[1] !== ".") {
+        expression = n;
+        updateDisplay()
+        return;
+    }
     // Mientras escriben, podemos mostrar el mismo contenido como "result"
+    expression += n;
+    updateDisplay()
+
 }
 
 function appendOperator(op) {
     // Si no hay nada, solo permitimos empezar por "-"
-
+    if (op !== "-" && expression === "") {
+        return;
+    }
     // No permitir dos operadores seguidos
+    if (isOperator(expression[expression.length-1])) {
+        return;
+    }
 
+    expression += op;
+    decimalActiv = false;
+    updateDisplay()
 }
 
 function appendDecimal() {
+    // Comprueba que ya hemos puesto decimal en el operador actual
+    if (decimalActiv) {
+        return;
+    }
     // Si está vacío, empezamos por "0."
-
     // Si el último es operador, añadimos "0."
+    if (expression === "" || isOperator(expression[expression.length-1])) {
+        expression += "0."
+        decimalActiv = true;
+        updateDisplay()
+        return;
+    }
 
     // Evitar 2 puntos decimales en el mismo número
+    if (expression[expression.length-1] === ".") {
+        return;
+    }
 
+    expression += "."
+    decimalActiv = true;
+    updateDisplay()
 }
 
 function calculate() {
     // No calcular si termina en operador
-
+    if (isOperator(expression[expression.length-1])) {
+        return;
+    }
     // Evaluación segura "básica" porque:
     // - Solo permitimos números, + - * / y puntos controlados.
     // - Aun así, en proyectos reales usarías un parser propio.
-
+    result = eval(expression);
+    expression = result;
     // División por cero (Infinity) o resultado no válido
-
+    if (result === Infinity) {
+        result = "0";
+        expression = "";
+        updateDisplay();
+    }
     // Redondeo suave para evitar números larguísimos por decimales
-
+    result = Math.round(result*100)/100;
+    expression = result;
+    updateDisplay();
 }
 
 // ==========================
