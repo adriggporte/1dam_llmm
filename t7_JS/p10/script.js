@@ -12,6 +12,9 @@ const numberButtons = document.querySelectorAll("[data-number]");
 const operatorButtons = document.querySelectorAll("[data-operator]");
 const actionButtons = document.querySelectorAll("[data-action]");
 let decimalActiv = false;
+const contenedorHistorial = document.getElementById("historyPanel")
+let listaHistorial = [];
+const historyList = document.getElementById("historyList");
 
 // ==========================
 //   UTILIDADES
@@ -106,24 +109,47 @@ function appendDecimal() {
     updateDisplay()
 }
 
+function actualizarHistorial() {
+    historyList.innerHTML = "";
+    listaHistorial.forEach(h => {
+        const elemento = document.createElement("div");
+        elemento.textContent = h;
+        elemento.className = "history-item";
+        historyList.appendChild(elemento);
+    })
+}
+
+function mostrarHistorial() {
+    contenedorHistorial.classList.toggle("visible");
+}
+
 function calculate() {
     // No calcular si termina en operador
-    if (isOperator(expression[expression.length-1])) {
+    if (isOperator(expression[expression.length-1]) || expression === "") {
+        result = "ERROR";
+        updateDisplay();
         return;
     }
     // Evaluación segura "básica" porque:
     // - Solo permitimos números, + - * / y puntos controlados.
     // - Aun así, en proyectos reales usarías un parser propio.
     result = eval(expression);
-    expression = result;
+
     // División por cero (Infinity) o resultado no válido
-    if (result === Infinity) {
-        result = "0";
+    if (!isFinite(result)) {
+        result = "ERROR";
         expression = "";
         updateDisplay();
+        return;
     }
     // Redondeo suave para evitar números larguísimos por decimales
     result = Math.round(result*100)/100;
+    if (listaHistorial.length === 5) {
+        listaHistorial.shift();
+    }
+    listaHistorial.push(expression+" = "+result);
+    actualizarHistorial();
+
     expression = result;
     updateDisplay();
 }
@@ -151,6 +177,7 @@ actionButtons.forEach((btn) => {
         if (action === "backspace") backspace();
         if (action === "decimal") appendDecimal();
         if (action === "equals") calculate();
+        if (action === "hist") mostrarHistorial();
     });
 });
 
