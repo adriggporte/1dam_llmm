@@ -87,6 +87,7 @@ function appendOperator(op) {
 
 function appendDecimal() {
     // Comprueba que ya hemos puesto decimal en el operador actual
+    // Evitar 2 puntos decimales en el mismo número
     if (decimalActiv) {
         return;
     }
@@ -96,11 +97,6 @@ function appendDecimal() {
         expression += "0."
         decimalActiv = true;
         updateDisplay()
-        return;
-    }
-
-    // Evitar 2 puntos decimales en el mismo número
-    if (expression[expression.length-1] === ".") {
         return;
     }
 
