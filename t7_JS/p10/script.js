@@ -140,6 +140,8 @@ function calculate() {
     }
     // Redondeo suave para evitar números larguísimos por decimales
     result = Math.round(result*100)/100;
+    // Como round y eval la convierten a número volvemos a pasar a string
+    result = result.toString();
     if (listaHistorial.length === 5) {
         listaHistorial.shift();
     }
@@ -176,6 +178,29 @@ actionButtons.forEach((btn) => {
         if (action === "hist") mostrarHistorial();
     });
 });
+
+// Feature escucha de botones teclado
+document.addEventListener("keydown", (event) => {
+    const tecla = event.key;
+
+    if (/^[0-9]$/.test(tecla)) {
+        appendNumber(tecla)
+    }
+    if (['+', '-', '*', '/'].includes(tecla)) {
+        appendOperator(tecla);
+    }
+    if (tecla === '.' || tecla === ',') {
+        appendDecimal();
+    }
+    if (tecla === 'Enter' || tecla === '=') {
+        calculate();
+    }
+    if (tecla === 'Backspace') {
+        backspace();
+    } else if (tecla === 'Escape' || tecla.toLowerCase() === 'c') {
+        clearAll();
+    }
+})
 
 // Pantalla inicial
 updateDisplay();
